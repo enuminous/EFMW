@@ -1,5 +1,7 @@
 # Pinned research dependencies
 
+> **2026-11-30 dependency gate:** The [error-propagation corrigendum](ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md) and [machine-readable register](error-propagation-register.json) govern historical dependencies. Preserve pinned evidence, but block any unconditional assertion inheriting a withdrawn, contradicted or unestablished premise. Do not infer a complete audit from this selected dependency table.
+
 | Source | Relationship and downstream record | Disposition |
 |---|---|---|
 | [Canonical 102 equations](https://github.com/enuminous/Monolithic_102_EFMW/blob/4129cc6e86396b6752433c80a78439662b441836/CANONICAL_102.md) | Preserved by the [frozen Lean review](https://github.com/enuminous/Monolithic-102-Zoo-Lean4/tree/01f51acb0b0e564105dcf7f14cc55998d41b91ce), with exact scope in [review-lock.json](../review-lock.json). | Catalogue hash matches. The ME-003 proof scope is flat Cartesian. |

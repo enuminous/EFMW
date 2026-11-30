@@ -1,0 +1,105 @@
+{
+  "schema": "efmw-error-propagation/1",
+  "as_of": "2026-11-30",
+  "scope": "Five documented families; downstream closure UNRESOLVED",
+  "status_policy": {
+    "blocked": [
+      "CONTRADICTED_APPLICATION",
+      "CONTRADICTED_LITERAL_SOURCE",
+      "VERIFICATION_CLAIM_WITHDRAWN",
+      "EQUIVALENCE_UNESTABLISHED",
+      "SUPERSEDED_FIGURES_AND_UNVERIFIED_COMPARATORS"
+    ],
+    "unknown": "UNRESOLVED",
+    "conditional": "Retain only with explicit hypotheses and valid implication; otherwise block unconditional claim"
+  },
+  "claims": [
+    {
+      "id": "EP-001",
+      "title": "Full-vector FieldSpace reconstruction",
+      "status": "CONTRADICTED_APPLICATION",
+      "disposition": "Withdraw application of the old full-vector premise; use projected input/output gluing only inside |S ∪ {s}| ≤ k. The conditional abstract theorem is retained.",
+      "sources": [
+        "https://github.com/enuminous/EFMW_Post156_Zoo_Audit/blob/6fbd8beddf442e7adb752ec30ae054a25857602b/docs/FIELDSPACE_CLOSURE_AUDIT.md",
+        "https://github.com/enuminous/EFMW_Post156_Zoo_Audit/blob/6fbd8beddf442e7adb752ec30ae054a25857602b/docs/PROJECTED_GLUING_REPAIR.md"
+      ],
+      "affected": [
+        "https://github.com/enuminous/Einsteinian-156-Aristotle/blob/main/GLUING_AUDIT.md",
+        "https://github.com/enuminous/Einsteinian-156-Aristotle/blob/main/GLOBAL_RECONSTRUCTION.md",
+        "https://github.com/enuminous/Einsteinian-156-Aristotle/blob/main/RECONSTRUCTION.md",
+        "https://github.com/enuminous/FieldSpace"
+      ],
+      "release_gate": "Any downstream global-reconstruction assertion must show that its actual input and output restrictions, compatibility hypotheses, and interaction class match the corrected theorem. No general physical closure follows."
+    },
+    {
+      "id": "EP-002",
+      "title": "FieldSpace source/action inconsistency",
+      "status": "CONTRADICTED_LITERAL_SOURCE",
+      "disposition": "Reject literal plus-potential equations as variations of the stated (-+++) action. The 360 scalar signs and 88 nonvariational + 2 unspecified gauge equations are affected occurrences, not independent new errors. Use the separately frozen C1 candidate when its assumptions apply; do not claim equivalence to all historical equations.",
+      "sources": [
+        "https://github.com/enuminous/EFMW-Lagrangian/blob/83f9d2ec03e055c6cd09aa6359189161ad1571f6/candidate/CANDIDATE.md",
+        "https://github.com/enuminous/papers/blob/main/research/efmw-c1-obs-001/sources/DERIVATION.md",
+        "https://github.com/enuminous/papers/blob/main/research/unity-001/phase-1/provenance-ledger.md"
+      ],
+      "affected": [
+        "https://github.com/enuminous/FieldSpace/blob/4f994c45c319b44eaa43133280a7671e768da87c/EFMW_165_field_equations.txt",
+        "https://github.com/enuminous/FieldSpace/blob/4f994c45c319b44eaa43133280a7671e768da87c/fieldspace_master_action.md",
+        "https://github.com/enuminous/Monolithic_102_EFMW",
+        "https://github.com/enuminous/Monolithic-102-Zoo-Lean4"
+      ],
+      "release_gate": "Identify the exact source branch, convention, action and variation; explicitly derive current/stress and reciprocity. Historical source and C1 are not interchangeable. No physical validation is inferred."
+    },
+    {
+      "id": "EP-003",
+      "title": "Historical claims of Millennium Prize problem solutions",
+      "status": "VERIFICATION_CLAIM_WITHDRAWN",
+      "disposition": "Withdraw assertions that RH, P vs NP, Yang–Mills mass gap, Navier–Stokes, Hodge or BSD were solved or verified by EFMW. Proposed arguments are not certified proofs. Dependent uses of RH as a proven premise are blocked unless explicitly conditional or supported by a valid proof. Retain the bounded P-NP local-search obstruction as a different result.",
+      "sources": [
+        "https://github.com/enuminous/EFMW-Scientific-Claims/blob/main/SCIENTIFIC_CLAIMS.md",
+        "https://github.com/enuminous/P-NP/blob/main/README.md"
+      ],
+      "affected": [
+        "https://github.com/enuminous/medium",
+        "https://github.com/enuminous/Medium2",
+        "https://github.com/enuminous/EFMW-Scientific-Claims"
+      ],
+      "release_gate": "Do not announce a solution or use it unconditionally without a complete independently checkable proof of the exact problem statement. No assertion that the conjectures themselves are false."
+    },
+    {
+      "id": "EP-004",
+      "title": "Equating distinct historical EFMW equations",
+      "status": "EQUIVALENCE_UNESTABLISHED",
+      "disposition": "Withdraw any inference of equivalence based on shared naming. The Jan 27 tensor equation has mismatched free index rank as written; the June 6 added terms lack a specified vector contraction and force dimensions. Other forms require distinct typed models. Preserve the 102 IDs as source labels, not equivalent laws.",
+      "sources": [
+        "https://github.com/enuminous/EFMW-Scientific-Claims/blob/main/SCIENTIFIC_CLAIMS.md#canonical-equation-crosswalk",
+        "https://github.com/enuminous/Monolithic_102_EFMW/blob/4129cc6e86396b6752433c80a78439662b441836/CANONICAL_102.md",
+        "https://github.com/enuminous/papers/blob/main/NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md"
+      ],
+      "affected": [
+        "https://github.com/enuminous/medium",
+        "https://github.com/enuminous/Medium2",
+        "https://github.com/enuminous/EFMW-Axioms",
+        "https://github.com/enuminous/Monolithic_102_EFMW",
+        "https://github.com/enuminous/EFMW"
+      ],
+      "release_gate": "For every asserted bridge require an explicit map of symbols, units, indices, domains, assumptions and a derivation (with counterexamples where appropriate). Otherwise record unresolved equivalence."
+    },
+    {
+      "id": "EP-005",
+      "title": "EXP-001 performance report and copied evidence",
+      "status": "SUPERSEDED_FIGURES_AND_UNVERIFIED_COMPARATORS",
+      "disposition": "Use frozen reproduced raw pre-onset FPR 6.1506% and median paired gain +16.5 steps. 1.129× is a single-run environment-specific median compute-time ratio, not a universal correction to runtime. Older 6.05% and 1.002× figures and RMS-EWMA/CUSUM section 7 results are unverified/noncanonical. EFMW-FULL is a historical transcribed-specification execution, not a second independent frozen replication.",
+      "sources": [
+        "https://github.com/enuminous/EFMW-EXP-001/blob/main/CONFIRMATORY_RECONCILIATION.md",
+        "https://github.com/enuminous/EFMW-EXP-001/blob/main/EVIDENCE_INDEX.md",
+        "https://github.com/enuminous/EFMW-FULL/blob/main/README.md"
+      ],
+      "affected": [
+        "https://github.com/enuminous/EFMW-EXP-001/blob/main/EFMW_EXP_001_Confirmatory_Results.docx",
+        "https://github.com/enuminous/EFMW-FULL",
+        "https://github.com/enuminous/papers"
+      ],
+      "release_gate": "Require frozen version, artifact path, seed split, endpoint, comparison and custody; count copied evidence once. Distinguish EXP-002 whole-run failure and EXP-003 mean-drift pass / exploratory variance-fault reversal from EXP-001 pointwise result."
+    }
+  ]
+}

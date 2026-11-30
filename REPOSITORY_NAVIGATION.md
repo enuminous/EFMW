@@ -1,5 +1,7 @@
 # eNuminous repository navigation
 
+> **Research correction (2026-11-30):** Start with the [error-propagation corrigendum](review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md) and [claim register](review/error-propagation-register.json) before relying on any historical research lineage. A navigation link is not evidence that a superseded premise is valid.
+
 > **Network index · 27 October 2026.** This is a navigational catalogue, not a statement of scientific validation. GitHub repository access was checked through the connected account; documentation, code, and experiments retain their own evidence status.
 
 **Public repositories linked:** 135. One private repository is deliberately omitted.
