@@ -1,0 +1,15 @@
+{
+  "id": "MASTER-PNP-001",
+  "version": "1.0",
+  "scope": "One adversarial instance; exact 3-CNF SAT search. Not a test of unrestricted P vs NP.",
+  "n": 16,
+  "radius": 15,
+  "initial": "0^16",
+  "rules": [
+    "Local non-increasing integer unsatisfied-clause descent; moves flip 1..15 bits; no restart, branching, worsening or nonlocal move; exhaust initial neighborhood.",
+    "Conventional exact DPLL with unit propagation, deterministic false-before-true branching; same formula, no initial assignment restriction; witness checked independently."
+  ],
+  "criterion": "Winner iff outputs a checked satisfying assignment while the other does not; otherwise no unique winner. No runtime comparison, no theorem about all algorithms.",
+  "expected_status": "declared before authoring execution",
+  "control": "check every assignment; verify exact three distinct variables per clause; verify cut identity; independently check DPLL witness; verify all proper nonempty flips worsen objective."
+}

@@ -1,0 +1,39 @@
+name: EFMW Master Engine PNP
+on:
+  push:
+    paths:
+      - 'master-engine/**'
+      - '.github/workflows/master-pnp.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  round:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Index schema test
+        run: python3 master-engine/ingest.py --self-test
+      - name: Load public source corpus
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 master-engine/ingest.py --out master-corpus
+      - name: Replay the single round
+        run: |
+          node --check master-engine/round.js
+          node master-engine/round.js > replay.json
+          cmp replay.json master-engine/result.json
+          node master-engine/round.js --dimacs > replay.cnf
+          cmp replay.cnf master-engine/instance.cnf
+          cat replay.json
+      - name: Preserve corpus receipt and index
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: master-engine-corpus-and-round
+          path: |
+            master-corpus/
+            replay.json
+            replay.cnf
+          if-no-files-found: warn

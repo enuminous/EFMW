@@ -1,0 +1,47 @@
+[
+  {
+    "repo": "enuminous/P-NP",
+    "path": "PAPER.md",
+    "role": "Original plateau obstruction and explicit algorithm-scope warning"
+  },
+  {
+    "repo": "enuminous/EFMW",
+    "path": "review/error-propagation-register.json",
+    "role": "EP-003 blocks claims of solving P versus NP"
+  },
+  {
+    "repo": "enuminous/Tortoise",
+    "path": "README.md",
+    "role": "Freeze, score, ablate; declare criteria before execution"
+  },
+  {
+    "repo": "enuminous/EFMW-Rule30",
+    "path": "README.md",
+    "role": "Finite evidence is not uniform proof"
+  },
+  {
+    "repo": "enuminous/EFMW-Cassandra-Effect",
+    "path": "research/PROTOCOL.md",
+    "role": "Evidence and adverse controls; no preferential identity-based scoring"
+  },
+  {
+    "repo": "enuminous/EFMW_Post156_Zoo_Audit",
+    "path": "docs/PROJECTED_GLUING_REPAIR.md",
+    "role": "Local-to-global inference requires exact hypotheses"
+  },
+  {
+    "repo": "enuminous/Imperium",
+    "path": "results/REPORT.md",
+    "role": "Trace consistency is not truth; preserve adverse outcome"
+  },
+  {
+    "repo": "enuminous/Devs2.0",
+    "path": "README.md",
+    "role": "Do not elevate draft evaluations to completed experiments"
+  },
+  {
+    "repo": "enuminous/math-Sat3",
+    "path": "README.md",
+    "role": "Third-party lower bound is unverified, not an input theorem"
+  }
+]
