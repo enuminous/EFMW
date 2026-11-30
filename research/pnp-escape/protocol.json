@@ -1,0 +1,107 @@
+{
+  "schema": "efmw-pnp-escape/1",
+  "id": "MASTER-PNP-002",
+  "date": "2026-11-30",
+  "title": "The Computational Escape Problem",
+  "classification": "mathematical research program; no general lower bound established",
+  "objective": "Find a noncircular resource obstruction stable under efficient representation changes, then demonstrate a superpolynomial lower bound for an explicitly sufficient model.",
+  "initial_test": {
+    "id": "ESC-001",
+    "family": "point functions encoded by padded signed unit clauses",
+    "n": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rules": "Before execution, enumerate every hidden word and every assignment. Check unique witness, equality to point oracle, exact width 3 and distinct variables, signed occurrence recovery after reversing clause order and alternating literal reversal, and adversarial all-zero transcript under every prefix of a fixed exhaustive query order.",
+    "stop": "Reject any lower-bound inference from point-evaluation hardness to explicit CNF time; do not count finite checks as proof.",
+    "expected_checks": "all assertions required; no performance threshold selected post-hoc"
+  },
+  "gates": [
+    {
+      "id": "ESC-001",
+      "depends": [],
+      "status": "ANALYTIC_AND_FINITE_EXECUTION",
+      "deliverable": "Access-model separation; same Boolean function, different available information.",
+      "accept": "Exact query adversary + linear occurrence decoder; finite replay."
+    },
+    {
+      "id": "ESC-002",
+      "depends": [
+        "ESC-001"
+      ],
+      "status": "NEXT",
+      "deliverable": "Resource-accounted solver model and compiler for polynomial-time representation changes.",
+      "accept": "Uniform machine, bit encoding, input-reading, arithmetic, data-structure maintenance, preprocessing, branching and all auxiliary state included. Give proof or counterexample to polynomial cost preservation; do not infer universality from convenience."
+    },
+    {
+      "id": "ESC-003",
+      "depends": [
+        "ESC-002"
+      ],
+      "status": "PROPOSED",
+      "deliverable": "Tseitin on bounded-degree expanders; resolution-width obstruction and Gaussian elimination escape control.",
+      "accept": "Reproduce known width-size bound with precise graph parameters; check independent GF(2) contradiction certificate; classify every claim by proof system. Do not promote resolution lower bound to SAT lower bound."
+    },
+    {
+      "id": "ESC-004",
+      "depends": [
+        "ESC-003"
+      ],
+      "status": "PROPOSED",
+      "deliverable": "Lift or falsify an invariant in stronger explicitly defined systems.",
+      "accept": "State inference operators; prove quantitative cost law; include extended variables, algebraic inference, proof sharing, nonlocal rewrites. Demonstrate exact simulation direction and overhead or record failure. A lower bound for a weaker system never automatically lifts."
+    },
+    {
+      "id": "ESC-005",
+      "depends": [
+        "ESC-004"
+      ],
+      "status": "UNRESOLVED",
+      "deliverable": "General uniform deterministic SAT lower bound or sufficient stronger theorem.",
+      "accept": "Correct universal quantifiers, polynomial representation overhead, explicit hard input family or valid algorithm-dependent adversary, no unproved hardness premise, barrier analysis and external mathematical review."
+    }
+  ],
+  "release": [
+    "ANALYTIC",
+    "FORMALLY_VERIFIED",
+    "FINITE_EXECUTION",
+    "REPLICATED",
+    "FAILED",
+    "UNRESOLVED"
+  ],
+  "primary_sources": [
+    {
+      "title": "P versus NP",
+      "url": "https://www.claymath.org/millennium/p-vs-np/"
+    },
+    {
+      "title": "Ben-Sasson and Wigderson, Short Proofs Are Narrow",
+      "url": "https://eccc.weizmann.ac.il/eccc-reports/1999/TR99-022/"
+    },
+    {
+      "title": "Cook and Reckhow, The Relative Efficiency of Propositional Proof Systems",
+      "url": "https://doi.org/10.2307/2273702"
+    },
+    {
+      "title": "Baker, Gill and Solovay, Relativizations of the P=?NP Question",
+      "url": "https://doi.org/10.1137/0204037"
+    },
+    {
+      "title": "Razborov and Rudich, Natural Proofs",
+      "url": "https://doi.org/10.1006/jcss.1997.1494"
+    },
+    {
+      "title": "Aaronson and Wigderson, Algebrization",
+      "url": "https://eccc.weizmann.ac.il/eccc-reports/2008/TR08-005/"
+    }
+  ],
+  "upstream": {
+    "pin": "caeed94fcbbe70b9e184efd25ad783d6cd3256dd",
+    "round": "master-engine/result.json",
+    "correction": "review/error-propagation-register.json",
+    "master_run": 46514171603
+  }
+}

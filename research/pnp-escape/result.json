@@ -1,0 +1,75 @@
+{
+  "id": "ESC-001",
+  "classification": "FINITE_EXECUTION_OF_ANALYTIC_CONTROL",
+  "status": "PASS",
+  "rows": [
+    {
+      "n": 4,
+      "hidden_words": 16,
+      "exact_3cnf_clauses": 16,
+      "literal_occurrences": 48,
+      "truth_table_checks": 256,
+      "successful_decodes": 16,
+      "all_zero_prefixes_checked": 16,
+      "oracle_survivor_checks": 256,
+      "deterministic_oracle_decision_worst_case_queries": 16,
+      "explicit_decoder_literal_reads": 48
+    },
+    {
+      "n": 5,
+      "hidden_words": 32,
+      "exact_3cnf_clauses": 20,
+      "literal_occurrences": 60,
+      "truth_table_checks": 1024,
+      "successful_decodes": 32,
+      "all_zero_prefixes_checked": 32,
+      "oracle_survivor_checks": 1024,
+      "deterministic_oracle_decision_worst_case_queries": 32,
+      "explicit_decoder_literal_reads": 60
+    },
+    {
+      "n": 6,
+      "hidden_words": 64,
+      "exact_3cnf_clauses": 24,
+      "literal_occurrences": 72,
+      "truth_table_checks": 4096,
+      "successful_decodes": 64,
+      "all_zero_prefixes_checked": 64,
+      "oracle_survivor_checks": 4096,
+      "deterministic_oracle_decision_worst_case_queries": 64,
+      "explicit_decoder_literal_reads": 72
+    },
+    {
+      "n": 7,
+      "hidden_words": 128,
+      "exact_3cnf_clauses": 28,
+      "literal_occurrences": 84,
+      "truth_table_checks": 16384,
+      "successful_decodes": 128,
+      "all_zero_prefixes_checked": 128,
+      "oracle_survivor_checks": 16384,
+      "deterministic_oracle_decision_worst_case_queries": 128,
+      "explicit_decoder_literal_reads": 84
+    },
+    {
+      "n": 8,
+      "hidden_words": 256,
+      "exact_3cnf_clauses": 32,
+      "literal_occurrences": 96,
+      "truth_table_checks": 65536,
+      "successful_decodes": 256,
+      "all_zero_prefixes_checked": 256,
+      "oracle_survivor_checks": 65536,
+      "deterministic_oracle_decision_worst_case_queries": 256,
+      "explicit_decoder_literal_reads": 96
+    }
+  ],
+  "totals": {
+    "hidden_words": 496,
+    "truth_table_checks": 87296,
+    "successful_decodes": 496,
+    "oracle_survivor_checks": 87296
+  },
+  "verdict": "Point-query hardness does not lift to explicit CNF. Witness entropy and witness count alone do not bound time.",
+  "p_vs_np": "UNRESOLVED"
+}
