@@ -1,0 +1,25 @@
+name: Orion Escape 002C
+on:
+  push:
+    paths:
+      - 'research/pnp-escape/orion-esc-002c/**'
+      - '.github/workflows/orion-esc-002c.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check research/pnp-escape/orion-esc-002c/run.js
+      - run: |
+          node research/pnp-escape/orion-esc-002c/run.js > replay.json
+          cmp replay.json research/pnp-escape/orion-esc-002c/results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ORION-ESC-002C-replay
+          path: replay.json
