@@ -23,6 +23,8 @@ A polynomial-time SAT decider gives polynomial-time witness search by self-reduc
 
 ### ESC-002 — Build a resource-accounted transformation calculus [NEXT]
 
+**December 1 — [ORION-ESC-002B](orion-esc-002b/README.md):** 64-node nonlinear Filter surrogate with scaling controls, structured nonlinear shortcuts, and a bounded general 3-CNF solver. Separates valid witness from recovery of an original. No general lower bound.
+
 **December 1 — [ORION-ESC-002A](orion-esc-002a/README.md):** exact two-chart Hopf reconstruction and finite sign constraints, with full versus compressed access. Bounded execution PASS; direct computational escape defeats inference from non-injectivity/topology alone. ESC-002 remains open as a general transformation calculus.
 Define a finite-string state containing original formula, work tape, proof/constraint database, derived facts, output, and an explicit cost ledger. Start with ordinary uniform deterministic bit computation, not a specially weak EFMW machine. An adapted EFMW trace is merely a view of a computation unless its semantics and overhead are proved.
 
