@@ -1,0 +1,33 @@
+{
+  "id": "ORION-ESC-002C",
+  "date": "2026-12-01",
+  "status": "FROZEN_EXPLORATORY_PROTOCOL",
+  "predecessor": "EFMW@0e96a6d5c08176fd9f32f533556bf4298fd4a525:research/pnp-escape/orion-esc-002b",
+  "blueprint": "https://tri-sphere-text.abethjones.workers.dev/ (retrieved 2026-12-01)",
+  "attribution": "A. Beth Jones's observer and 64-node Filter framing motivates collaboration. Four observers, partition, communication codecs and constraints are experimental surrogates; no authoritative Orion discrete wiring is claimed.",
+  "sizes": [
+    16,
+    64,
+    256
+  ],
+  "seeds": [
+    17,
+    23,
+    41
+  ],
+  "observers": 4,
+  "matched_inputs": "Replicate ESC-002B generator exactly, including seeded permutation, signs and CNF shuffling. Compare generator output with predecessor hidden words and clause/literal counts when readable. Include three planted families DAG, RING, CROSS.",
+  "interfaces": {
+    "islands": "Disjoint constraint ownership; no shared private RHS or clause signs. In ring, exact local satisfaction checked independently over four boundary inputs, no global conclusion. In cross, count local scopes and shared-variable separator; do not infer globally SAT from local SAT.",
+    "full_room": "Gather exact private data; common public topology is supplied in a separately charged setup ledger. DAG/RING use explicit gate descriptors and known topology, not deliberately inflated CNF baseline; full structured solver handles every gate. CROSS sends full private literal signs for public variable triples and runs same DPLL as predecessor, using 3,000,000 literal-probe cap; certified previous statuses cross-checked. All SAT witnesses checked; UNSAT in new tests only via exact structured proof or checked DPLL certificate. A cap returns UNKNOWN.",
+    "compact_room": "DAG: fixed public dependency routes, synchronous rounds of sending a known value to each distinct remote consumer owner; wait for all needed inputs, evaluate each gate once; collect whole witness and check locally plus independent centralized verification. RING: contiguous blocks in public cyclic order, each observer evaluates its block on all four incoming two-bit states, sends 4-bit validity mask plus 8 output bits (12 bits per observer). Compose four transfer relations, try all four global start states, reconstruct one passing path and validate all gates. Count local table work, composition lookups, recomputation and validation. Partition ablation: round-robin cyclic gate ownership; send same 12-bit summary per contiguous run (n runs); no free compressed summary. CROSS: exact local projection onto shared variables only if local scope <=16; enumerate local assignments, project satisfying ones; dense bitmap over boundary assignments, join all four by enumerating shared assignments only if total shared <=16. Recover private witness, check full formula. If cap violated, abstain before enumeration. Do not treat guard as hardness theorem."
+  },
+  "accounting": "Fixed shared topology manifest: n and family known; encode ordered ring/DAG gate records (3 variable IDs of ceil(log2 n) bits; DAG anchor IDs separately; ring order implicit in ordered gate records); CROSS ordered variable triples, 3 IDs each; topology payload bits and optional 4-copy point-to-point setup reported separately. Inputs private: one RHS bit per gate/anchor; CROSS one sign bit per literal. Protocol order, static schedules and message framing known; count logical payload bits, not network packets/latency. DAG routed message includes variable ID+value; synchronous rounds and round scans counted. Ring summary fixed 12 bits/run. Request chosen boundary inputs (2 bits/run), collect n witness bits (also charge full-room output n bits when delivering to same external verifier), 4 one-bit local verdicts for compact SAT, report search/verification work separately. CROSS bitmap lengths, join probes, local clause probes and witness recovery communication charged; no free preprocessing or parallel speedup claim. Distinguish central output already in memory versus external output; report network aggregation separately from witness delivery.",
+  "controls": [
+    "Ring all b_i=1, n=16,64,256 (n=1 mod 3): every local segment satisfiable but composed map has no fixed point (00 enters cycle 01->11->10->01). Both full and compact classify UNSAT; analytic proof recorded. Round-robin ablation same classification.",
+    "Corrupt a ring summary entry and verify recomputation detects it; missing summary must produce INCOMPLETE, never global SAT. Honest-local-check assumption; no claim of Byzantine security.",
+    "Check full-room and compact exact ring model counts and every selected witness; verify DAG equality; compare cross projected classification/witness with full-room result when resolved; budget or scope caps are UNKNOWN. Verify all contradictions/UNSAT classifications from exact maps, exhaustive enumeration or checked proof.",
+    "At 64 nodes demonstrate local island satisfiability does not entail global consistency. Preserve UNKNOWN and negative results."
+  ],
+  "release_rule": "Execute all sizes/seeds and controls. PASS means gates passed, not that collaboration improves every case. No inference about all SAT solvers, ontology or physical validation. Do not claim that evidence aggregation can recreate missing information absent from the union."
+}
