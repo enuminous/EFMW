@@ -1,0 +1,46 @@
+{
+  "id": "ORION-ESC-002B",
+  "date": "2026-12-01",
+  "status": "FROZEN_EXPLORATORY_PROTOCOL",
+  "predecessor": "EFMW@894c5105faed0bf1760cc21e9fb985bc963bcfd9:research/pnp-escape/orion-esc-002a",
+  "attribution": "Beth Jones's live TriSphere Blueprint specifies the Layer 6 64-node tetrahedral Filter and Product/Compost split. No authoritative discrete adjacency matrix or Boolean valve table was recovered. The recursive four-way node labels and all gate rules below are an explicit experimental surrogate, not a derivation from the Blueprint.",
+  "blueprint": "https://tri-sphere-text.abethjones.workers.dev/ (read 2026-12-01)",
+  "sizes": [
+    16,
+    64,
+    256
+  ],
+  "seeds": [
+    17,
+    23,
+    41
+  ],
+  "node_labels": "All base-4 strings of length log_4(n); 000..333 at 64 nodes. Top-level labels partition into four equal groups. The labels do not specify Euclidean node coordinates.",
+  "fiber": "x_i in {0,1} denotes the antipodal sign of a previously normalized Hopf lift. The base observation is invariant under all sign choices; the experiment operates only on signs, does not rerun geometric reconstruction. Uniform hidden phases independent of the bases imply exact recovery probability at most 2^-n from bases alone.",
+  "families": [
+    {
+      "id": "DAG-ANDXOR",
+      "description": "Four explicit anchors; other nodes have x_i = b_i XOR (x_j AND x_k) with distinct predecessors in a seeded permuted topological order; planted RHS. Scramble gate and clause order. Verify uniquely recoverable by Kahn topological evaluation. Compile each gate to four exact 3-literal forbidden rows plus unit anchors."
+    },
+    {
+      "id": "RING-ANDXOR",
+      "description": "Explicit permuted cycle, x_i = b_i XOR (x_{i-1} AND x_{i-2}), modulo n. Plant RHS. Enumerate all four possible initial two-bit seeds, propagate recurrence, verify wrap-around equations; exact witness count. Compile to four 3-literal clauses per gate."
+    },
+    {
+      "id": "CROSS-3SAT",
+      "description": "m=17n/4 planted random exact 3-CNF clauses, each draws distinct variables from three distinct top-level groups. Clause sign pattern uniformly among seven nonzero literal-truth patterns at hidden witness using seeded pseudorandom generator. Duplicates permitted. No unique-witness guarantee or hardness claim. Do not give planted solution to solver except in a separate blocking-clause query."
+    }
+  ],
+  "generic_solver": {
+    "algorithm": "Deterministic recursive DPLL with repeated unit propagation, unresolved occurrence heuristic and deterministic tie-breaking. Maximum 3000000 literal probes per query, including branch-heuristic literal scans; return UNKNOWN on exhaustion. Report branch nodes, decisions, units, conflicts, literal probes, additional checker work separately.",
+    "queries": "For each family/size/seed, first find any model, then add single wide clause blocking the original planted word and search for an alternative. Validate all SAT witnesses against original or augmented formula. All UNSAT claims from DPLL require independent replay of a tree certificate of forced units, conflict leaves, and exhaustive binary branches. UNKNOWN never counts as UNSAT."
+  },
+  "negative_controls": [
+    "Truth-table equivalence of nonlinear gate and CNF for both RHS values.",
+    "Check every direct structured witness against both gate equations and compiled clauses; compare generic DPLL results to complete structured classification where available.",
+    "At 64 nodes, one additional opposite-RHS gate (DAG/RING) or full eight-clause exclusion cube (CROSS) creates a local contradiction; validate UNSAT via all eight assignments to the implicated triple, and run same generic solver budget. Control may return UNKNOWN but never SAT.",
+    "Check alternative models against blocked original. Exact original recovery not inferred from finding any witness."
+  ],
+  "accounting": "Count gate evaluations, seed candidates and final validation work for structured algorithms; report explicit encodings including ring order / gate data as separate representation from CNF. No speed ranking from incomparable operation counts. Dense label count and n not total bit input. All data seeded and exact.",
+  "interpretation": "Survival of nonlinearity alone as a universal resource barrier is falsified if nonlinear structured families admit explicit polynomial algorithms. Cross-group 3-CNF is a bounded test; finite branch counts or failures under a cap do not establish a lower bound for all algorithms. No physics, consciousness, peer review or P vs NP claim. Freeze protocol before executing."
+}
