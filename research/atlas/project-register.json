@@ -1,0 +1,184 @@
+{
+  "schema": "efmw-research-atlas-project-register/1",
+  "as_of": "2026-12-08",
+  "scope": "Curated portfolio entry points; not a complete repository crawl.",
+  "status_vocabulary": [
+    "ASSERTED",
+    "HYPOTHETICAL",
+    "UNRESOLVED",
+    "SIMULATED",
+    "OBSERVED",
+    "REPRODUCED",
+    "INDEPENDENTLY_REPLICATED",
+    "FORMALLY_PROVED",
+    "CONTRADICTED",
+    "SUPERSEDED",
+    "WITHDRAWN",
+    "BLOCKED",
+    "PASS",
+    "FAIL",
+    "N/A"
+  ],
+  "relationship_types": [
+    "navigation",
+    "depends-on",
+    "implements",
+    "tests",
+    "replicates",
+    "contradicts",
+    "supersedes",
+    "attributes-to",
+    "audits"
+  ],
+  "projects": [
+    {
+      "id": "EFMW-FOUNDATIONS",
+      "family": "foundations",
+      "repository": "https://github.com/enuminous/EFMW",
+      "related": [
+        "https://github.com/enuminous/Monolithic_102_EFMW",
+        "https://github.com/enuminous/EFMW-Axioms",
+        "https://github.com/enuminous/EFMW-Scientific-Claims",
+        "https://github.com/enuminous/EFMW-Lagrangian"
+      ],
+      "disposition": "MIXED",
+      "notes": "102 equation identifiers are source labels, not proof of equivalence. Frozen formal review and 2026-11-30 corrigendum govern claim boundaries."
+    },
+    {
+      "id": "FORMAL-VERIFICATION",
+      "family": "verification",
+      "repository": "https://github.com/enuminous/Monolithic-102-Zoo-Lean4",
+      "related": [
+        "https://github.com/enuminous/Monolithic-Zoo-Lean4",
+        "https://github.com/enuminous/Ramtastic",
+        "https://github.com/enuminous/EFMW-EXP-001"
+      ],
+      "disposition": "MIXED",
+      "notes": "Pinned Lean results apply to exact formal scope; no physical interpretation follows automatically."
+    },
+    {
+      "id": "EFMW-RECURSIVE-COHERENCE",
+      "family": "experiments",
+      "repository": "https://github.com/enuminous/EFMW-EXP-001",
+      "related": [
+        "https://github.com/enuminous/EFMW-FULL",
+        "https://github.com/enuminous/Coherence-Prediction-Engine",
+        "https://github.com/enuminous/papers"
+      ],
+      "disposition": "MIXED",
+      "notes": "EXP-001 frozen figures corrected; EFMW-FULL is not an independent replication; INT-001 confirmatory comparison remains draft."
+    },
+    {
+      "id": "STOP-002",
+      "family": "autonomy-and-control",
+      "repository": "https://github.com/enuminous/Stop",
+      "related": [],
+      "disposition": "LOCAL-LAB-WITH-VERIFIER-DEFECT",
+      "notes": "Four deterministic scenario outcomes matched expectations in reconstructed local execution; one corruption test exposed non-contiguous sequence acceptance. Clean checkout and CI not verified in that run."
+    },
+    {
+      "id": "PRINCIPALS-AUTONOMY",
+      "family": "autonomy-and-governance",
+      "repository": "https://github.com/enuminous/Autonomy",
+      "related": [
+        "https://github.com/enuminous/Imperium",
+        "https://github.com/enuminous/Coordination"
+      ],
+      "disposition": "SYNTHETIC-REFERENCE-MODEL",
+      "notes": "Local programmed discretion and synthetic reversal; real-world independence and live reversal assurance unresolved."
+    },
+    {
+      "id": "COGNITIVE-RIGHTS",
+      "family": "rights-and-governance",
+      "repository": "https://github.com/enuminous/Cognitive-Rights",
+      "related": [],
+      "disposition": "PROPOSAL-AND-LOCAL-REFERENCE-IMPLEMENTATION",
+      "notes": "16 predetermined synthetic cases; unanchored evidence deliberately unresolved; no sentience or legal status finding."
+    },
+    {
+      "id": "STANDARD-MODEL-REDUCTION",
+      "family": "physics",
+      "repository": "https://github.com/enuminous/Standard-Model-Reduction",
+      "related": [
+        "https://github.com/enuminous/Higgs-Gauge-Lab",
+        "https://github.com/enuminous/EFMW-Physics-Lab"
+      ],
+      "disposition": "ESTABLISHED-THEORY-NOTATION-RECONSTRUCTION",
+      "notes": "16 targeted checks documented; 39-strata proposal unresolved; no new parameter-free theory claim."
+    },
+    {
+      "id": "EFMW-PHYSICS-LAB",
+      "family": "physics",
+      "repository": "https://github.com/enuminous/EFMW-Physics-Lab",
+      "related": [
+        "https://github.com/enuminous/EFMW-Lagrangian",
+        "https://github.com/enuminous/papers"
+      ],
+      "disposition": "CLASSICAL-COMPUTATIONAL-LAB",
+      "notes": "Matched classical lattice simulation with candidate scalar and hypothetical portal; not full SM, QFT, gravity, or physical validation."
+    },
+    {
+      "id": "QUANTUM-GEOMETRY",
+      "family": "quantum-geometry",
+      "repository": "https://github.com/enuminous/Base888-Quantum-Geometry",
+      "related": [
+        "https://github.com/enuminous/Quantum-Gravity",
+        "https://github.com/enuminous/QST"
+      ],
+      "disposition": "CANDIDATE-RESEARCH-PROGRAM",
+      "notes": "Connected artifacts do not establish a derivation or empirical validation."
+    },
+    {
+      "id": "TRISPHERE",
+      "family": "dynamical-systems",
+      "repository": "https://github.com/enuminous/trisphere",
+      "related": [],
+      "disposition": "EXECUTABLE-MATHEMATICAL-LAB",
+      "notes": "Dimensionless diagnostic oscillator; physical coupling not established. Manuscript attribution to Beth/TGS:ATE/ORION retained."
+    },
+    {
+      "id": "ORION",
+      "family": "platform-and-simulation",
+      "repository": "https://github.com/enuminous/Orion-Game",
+      "related": [],
+      "disposition": "LOCAL-PRE-ALPHA-PLATFORM",
+      "notes": "Current sandbox route and attribution boundaries are governed by repository scope documents; not production MMO."
+    },
+    {
+      "id": "TOKAMAK",
+      "family": "plasma-and-control",
+      "repository": null,
+      "related": [],
+      "disposition": "UNRESOLVED",
+      "notes": "Research direction using OpenSTEP/EB-CC, UKAEA Fiesta, and FreeGS; candidate 5 cm displacement result requires exact configuration and independent replay."
+    },
+    {
+      "id": "COGNITIVE-PHYSICS",
+      "family": "cognition-experiments",
+      "repository": null,
+      "related": [
+        "https://github.com/enuminous/papers"
+      ],
+      "disposition": "PROTOCOL-INVENTORY-REQUIRED",
+      "notes": "Five-experiment program requires per-protocol operational definitions, controls, preregistration, raw data, and independent custody."
+    },
+    {
+      "id": "MONOLITHIC-ASSURANCE",
+      "family": "institutional-translation",
+      "repository": "https://github.com/enuminous/Monolithic",
+      "related": [
+        "https://github.com/enuminous/Tortoise",
+        "https://github.com/enuminous/Stop",
+        "https://github.com/enuminous/Autonomy"
+      ],
+      "disposition": "COMMERCIAL-TRANSLATION-IN-DEVELOPMENT",
+      "notes": "Bounded technical assurance only; no blanket certification claim."
+    }
+  ],
+  "governance": {
+    "canonicalEvidenceRule": "Every claim must identify exact source revision, scope, assumptions, evidence class, dependencies, limitations, and next closure test.",
+    "independenceRule": "Separate labels, keys, hashes, or roles do not alone establish independent control.",
+    "attributionRule": "Preserve upstream authorship and IP boundaries; ORION/TriSphere source and manuscript attribution to A. Beth Jones / TGS:ATE is retained.",
+    "unknownRule": "Unknown fields remain UNRESOLVED; this curated register is not a complete repository scan."
+  }
+}
