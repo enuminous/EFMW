@@ -1,5 +1,7 @@
 # EFMW — review entry point
 
+> **Research Atlas:** [EFMW Research Atlas — theory, experiments, verification, and open questions](RESEARCH_ATLAS.md) · [Machine-readable project register](research/atlas/project-register.json). The Atlas is a curated portfolio map, not a claim of complete repository reconciliation or scientific validation.
+
 > **2026-11-30 correction — [Error-propagation corrigendum](review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md) · [Machine-readable register](review/error-propagation-register.json).** Five historical error families are reconciled: old full-vector gluing, literal FieldSpace action mismatch, unsupported claims of Millennium-problem solutions, unestablished equivalence of historical EFMW equations, and superseded EXP-001 reporting. Dependent unconditional claims are blocked until independently justified. Frozen originals remain historical; full downstream closure is unresolved.
 
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
