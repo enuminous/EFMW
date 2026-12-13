@@ -1,0 +1,57 @@
+name: Vesper visualization provenance
+on:
+  push:
+    paths:
+      - '.vesper/**'
+      - '**/*.json'
+      - '**/*.csv'
+      - 'CONTINUUM_BRIDGE.md'
+      - 'RESEARCH_ATLAS.md'
+      - 'CLAIMS.md'
+      - 'claims.json'
+      - '.github/workflows/vesper-visuals.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate scene registry and hash source inputs
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, sys
+          root=pathlib.Path('.')
+          manifest_path=root/'.vesper/manifest.json'
+          m=json.loads(manifest_path.read_text())
+          assert m.get('schema')=='vesper-research-manifest/v1'
+          assert isinstance(m.get('scenes'),list) and m['scenes']
+          records=[]
+          for scene in m['scenes']:
+              p=root/'.vesper'/scene['playbook']
+              assert p.is_file(), f'missing playbook: {p}'
+              source=p.read_text()
+              assert source.strip(), f'empty playbook: {p}'
+              assert 'scene ' in source, f'missing scene declaration: {p}'
+              inputs=[]
+              for item in scene.get('inputs',[]):
+                  q=(p.parent/item).resolve()
+                  if not q.is_file():
+                      print(f'WARNING: declared source input not found: {item}')
+                      continue
+                  inputs.append({'path':str(q.relative_to(root.resolve())),'sha256':hashlib.sha256(q.read_bytes()).hexdigest()})
+              records.append({'id':scene['id'],'title':scene['title'],'playbook':str(p),'playbook_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'status':scene['status'],'inputs':inputs,'render_status':'NOT_RENDERED_NO_HEADLESS_VESPER_CONTRACT'})
+          out={'schema':'vesper-provenance/v1','project':m['project'],'repository':m['source_repository'],'commit':__import__('os').environ.get('GITHUB_SHA'),'workflow_run':__import__('os').environ.get('GITHUB_RUN_ID'),'studio':m['studio'],'scenes':records,'disclaimer':'This workflow validates playbook presence and records hashes. It does not render or validate scientific claims.'}
+          pathlib.Path('vesper-provenance.json').write_text(json.dumps(out,indent=2)+'\\n')
+          print(json.dumps(out,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vesper-provenance
+          path: vesper-provenance.json
+          if-no-files-found: error
