@@ -1,0 +1,13 @@
+# EFMW field/geometry interface — schematic only
+scene 1280x720 fps 30 duration 8
+background #07111f
+view x -6..6 y -3.375..3.375
+title "FIELD ↔ GEOMETRY" subtitle "Candidate interface · derivation and physical status remain open" from 0 to 3
+palette aurora #071022 #2f6fb2 #8be9d8 #ffd479
+param a from 0.3 to 1.2 over 0..8 ease inOut
+heat sin(x*a)*cos(y*a) palette aurora res 100
+label "METRIC / CONNECTION" at -5.2 2.7
+label "FIELD CONFIGURATION" at -5.2 2.2
+label "DYNAMICS" at -5.2 1.7
+label "OBSERVABLE MAP" at -5.2 1.2
+caption "Illustrative mathematical field only; not a numerical EFMW prediction or observation." from 0 to 8
