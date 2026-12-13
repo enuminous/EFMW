@@ -487,6 +487,7 @@ The Atlas should make it easier to disagree with EFMW, revise it, or reject a cl
 ## 4.8 MATHEMATICA MAGNA — mathematical research portfolio
 
 **Programme overview:** [WEAVER NEXUS 369 ∞ — MATHEMATICA MAGNA](https://github.com/enuminous/papers/blob/main/WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md)  
+**Source attribution:** Ryan (“Architect Weaver”); shared from X through ChatGPT chat-share in the Monolithic LLC Chatroom, as reported by Matthew. Original source and reuse permissions not independently authenticated. Monolithic's role is editorial integration, not a claim of authorship.
 **Observatory integration:** [Programme mapping and evidence contract](https://github.com/enuminous/Observatory/blob/main/MATHEMATICA_MAGNA.md)
 
 **Question:** Can discovery, finite classification, exceptional algebra, spectral analysis, arithmetic geometry, and proof-oriented computation be organized into a source-pinned, independently reviewable mathematical knowledge system?
