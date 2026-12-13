@@ -482,3 +482,28 @@ The Atlas should make it easier to disagree with EFMW, revise it, or reject a cl
 - The Atlas maintainer must mark unknown fields as UNRESOLVED, not fill them by inference.
 
 **Next review:** after the STOP verifier repair and the first claim-to-artifact registry pass.
+
+
+## 4.8 MATHEMATICA MAGNA — mathematical research portfolio
+
+**Programme overview:** [WEAVER NEXUS 369 ∞ — MATHEMATICA MAGNA](https://github.com/enuminous/papers/blob/main/WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md)  
+**Observatory integration:** [Programme mapping and evidence contract](https://github.com/enuminous/Observatory/blob/main/MATHEMATICA_MAGNA.md)
+
+**Question:** Can discovery, finite classification, exceptional algebra, spectral analysis, arithmetic geometry, and proof-oriented computation be organized into a source-pinned, independently reviewable mathematical knowledge system?
+
+**Programme map**
+- INTELLECTUS MAGNA: NOESIS / LOGOS / SOPHIA — discovery, proof, interpretation.
+- MATHOS PRIME — executable workbench and dependency records.
+- LUDUS MATHEMATICUS — finite combinatorics and tournament overlap.
+- MATHEMATICA SACRA — exceptional algebra and geometry.
+- SPECTRALIS — spectral and operator correspondences.
+- GOLAY × LATTICIS × MONSTER — codes, lattices, modular forms.
+- INFINITAS × CURVAE — arithmetic geometry and elliptic curves.
+- MASSA × COERCITAS × INTERACTIO — finite gauge dynamics, compatible excitations, overlapping interactions.
+- DYNAMICA × PHYSIS — applied mathematics and scientific models.
+- ASSIMILATIO × SCIENTIA — sources and dependencies.
+- PROBATIO × PRAXIS — certificates, proof obligations, replay, challenge.
+
+**Evidence boundary:** supplied counts are inherited and overlapping; candidate results remain unratified pending their stated review and formalization. The tournament interval, BSD computations, finite gauge bounds, and exceptional-structure calculations retain source-specific assumptions. No Millennium Prize solution, general intelligence, complete Yang–Mills construction, or physical unification is claimed.
+
+**Integration rule:** cross-links are navigation, not proof of derivation or equivalence. Every promoted claim must be pinned to exact artifacts and commits, with definitions, assumptions, evidence class, reproduction instructions, review status, and open obligations. Existing MOC-001 counts and scorecard remain unchanged.
