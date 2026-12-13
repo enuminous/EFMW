@@ -1,0 +1,7 @@
+{
+  "schema":"vesper-research-manifest/v1","project":"EFMW","studio":"https://vesper.cicada71.net/","source_repository":"enuminous/EFMW",
+  "scenes":[
+    {"id":"unification-atlas","title":"EFMW Unification Atlas","playbook":"unification-atlas.hes","inputs":["../RESEARCH_ATLAS.md"],"status":"RESEARCH_PROGRAM","purpose":"Conceptual map of theory domains and interfaces; not a completed unified theory."},
+    {"id":"field-interface","title":"Field and Geometry Interface","playbook":"field-interface.hes","inputs":["../RESEARCH_ATLAS.md"],"status":"HYPOTHETICAL","purpose":"Schematic field/geometry visualization; not a derived physical solution."}
+  ],"policy":{"preserve_source_status":true,"require_source_commit":true,"no_implicit_physical_validation":true}
+}
