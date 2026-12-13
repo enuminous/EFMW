@@ -1,0 +1,16 @@
+# EFMW unification programme — conceptual atlas
+scene 1280x720 fps 30 duration 8
+background #07111f
+view x -6..6 y -3.375..3.375
+title "EFMW · UNIFICATION ATLAS" subtitle "Research programme · physical unity unresolved" from 0 to 3
+palette aurora #071022 #2f6fb2 #8be9d8 #ffd479
+param t from 0 to 1 over 0..8 ease inOut
+parametric 2.2*cos(u), 1.35*sin(u) u 0..tau
+label "GENERAL RELATIVITY" at -5.3 2.4
+label "QUANTUM THEORY / QFT" at -5.3 1.8
+label "STANDARD MODEL" at -5.3 1.2
+label "THERMODYNAMICS" at -5.3 0.6
+label "COSMOLOGY" at -5.3 0.0
+label "INFORMATION / EMERGENCE" at -5.3 -0.6
+label "GEOMETRY · DYNAMICS · OBSERVABLES" at 1.1 -2.4
+caption "A research map, not evidence that these theories have been unified." from 0 to 8
