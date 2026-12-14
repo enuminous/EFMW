@@ -141,3 +141,8 @@ This is a research prototype. The token-hash encoder is a deterministic feature 
 
 > **Interpretation:** Cross-links represent research dependencies and comparisons. The Standard Model and continuum gravity are inputs in current QST calculations; their emergence from Base888 and the physical status of the pressure cycle remain **UNRESOLVED**.
 <!-- ENUMINOUS-RESEARCH-CHAIN:END -->
+
+
+## ORION–EFMW research interface
+
+- [ORION–EFMW-001: Eight-Point Witness Boundary and Information-Preserving Release](https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) — separates the eight-point geometric hypothesis from testable information-preserving conflict-record requirements. Proposal only; no proof or empirical validation claimed.
