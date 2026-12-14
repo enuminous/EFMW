@@ -1,5 +1,8 @@
 # eNuminous repository navigation
 
+
+**Network front doors:** [Observe Unity Observatory](https://enuminous.github.io/Observatory/) · [Canonical cross-project research network](https://github.com/enuminous/Observatory/blob/main/RESEARCH_NETWORK.md) · [Papers](https://github.com/enuminous/papers)
+
 > **Research correction (2026-11-30):** Start with the [error-propagation corrigendum](review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md) and [claim register](review/error-propagation-register.json) before relying on any historical research lineage. A navigation link is not evidence that a superseded premise is valid.
 
 > **Network index · 27 October 2026.** This is a navigational catalogue, not a statement of scientific validation. GitHub repository access was checked through the connected account; documentation, code, and experiments retain their own evidence status.
