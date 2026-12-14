@@ -7,6 +7,10 @@
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
 ## Repository navigation
 
+[Complete research network](https://github.com/enuminous/Observatory/blob/main/RESEARCH_NETWORK.md) · [Observe Unity Observatory](https://enuminous.github.io/Observatory/)
+
+
+
 **eNuminous network:** [All public repositories](https://github.com/enuminous/EFMW/blob/main/REPOSITORY_NAVIGATION.md) · [EFMW](https://github.com/enuminous/EFMW) · [102 equations](https://github.com/enuminous/Monolithic_102_EFMW) · [Frozen Lean](https://github.com/enuminous/Monolithic-102-Zoo-Lean4) · [Zoo](https://github.com/enuminous/Tortoise) · [Papers](https://github.com/enuminous/papers) · [Quantum geometry](https://github.com/enuminous/Base888-Quantum-Geometry)
 
 **This project:** [Repository home](https://github.com/enuminous/EFMW) · [Subject index](https://github.com/enuminous/EFMW/blob/main/REPOSITORY_NAVIGATION.md#core-efmw-and-review)
