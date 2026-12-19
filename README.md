@@ -146,3 +146,8 @@ This is a research prototype. The token-hash encoder is a deterministic feature 
 ## ORION–EFMW research interface
 
 - [ORION–EFMW-001: Eight-Point Witness Boundary and Information-Preserving Release](https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) — separates the eight-point geometric hypothesis from testable information-preserving conflict-record requirements. Proposal only; no proof or empirical validation claimed.
+
+
+## Provenance-aware memory integration
+
+[EFMW Memory Integration](docs/MEMORY_INTEGRATION.md) specifies how the existing MillieComplex provenance-aware memory prototype can align with the shared [eNuminous Memory architecture and lab](https://github.com/enuminous/Memory). It preserves source lineage, SAM-compatible epistemic states, exact proof/experiment provenance, and the distinction between retrieval and verification. **Specification only:** no new runtime adapter or shared backend is claimed.
