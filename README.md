@@ -151,3 +151,8 @@ This is a research prototype. The token-hash encoder is a deterministic feature 
 ## Provenance-aware memory integration
 
 [EFMW Memory Integration](docs/MEMORY_INTEGRATION.md) specifies how the existing MillieComplex provenance-aware memory prototype can align with the shared [eNuminous Memory architecture and lab](https://github.com/enuminous/Memory). It preserves source lineage, SAM-compatible epistemic states, exact proof/experiment provenance, and the distinction between retrieval and verification. **Specification only:** no new runtime adapter or shared backend is claimed.
+
+
+## ORION / TriSphere interpretive architecture — 20 December 2026
+
+The [Row 298 record](https://github.com/enuminous/papers/blob/main/research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) preserves the source-attributed convention: shell-ward movement is inhale; CRP-ward return is exhale. The tri-torus, same-I, and five-layer GPS descriptions remain interpretive architecture, not EFMW-derived physical results. See the [TriSphere repository](https://github.com/enuminous/trisphere) for synchronized Blueprint source files. No EFMW theorem or Yang–Mills status is changed by this clarification.
