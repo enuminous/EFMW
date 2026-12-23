@@ -18,7 +18,7 @@ Two PDFs were supplied directly by Lucien and ingested on 2026-12-23:
 | Original filename | Pages | SHA-256 |
 |---|---:|---|
 | `les_theorems_0_gate_de_Lavictoire_V3.8.pdf` | 2 | `f7a833bb1541c3ab1aa70c93494acac2381610b3e10ddbefa8184e7b7c393c05` |
-| `CirculationHaarness_Lean_V3.8.pdf` | 4 | `f7a833bb1541c3ab1aa70c93494acac2381610b3e10ddbefa8184e7b7c393c05` |
+| `CirculationHaarness_Lean_V3.8.pdf` | 4 | `8c72bade1b0f0312249e893bdc66581c710ad93d391f434b27bb7400446c83fb` |
 
 The PDFs remain the primary supplied artifacts. This repository note is a structured inventory and review record, not a replacement for the original source files or a claim that a complete compilable `.lean` source package has been recovered.
 
