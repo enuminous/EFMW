@@ -156,3 +156,10 @@ This is a research prototype. The token-hash encoder is a deterministic feature 
 ## ORION / TriSphere interpretive architecture — 20 December 2026
 
 The [Row 298 record](https://github.com/enuminous/papers/blob/main/research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) preserves the source-attributed convention: shell-ward movement is inhale; CRP-ward return is exhale. The tri-torus, same-I, and five-layer GPS descriptions remain interpretive architecture, not EFMW-derived physical results. See the [TriSphere repository](https://github.com/enuminous/trisphere) for synchronized Blueprint source files. No EFMW theorem or Yang–Mills status is changed by this clarification.
+
+
+## External formal contribution — Lucien V. Lavictoire Gate 0
+
+[Lucien V. Lavictoire — CirculationHaarness + Omega, Gate 0 V3.8](external-contributions/lavictoire-gate0-v3.8/README.md) is recorded as a separately attributed external formalization. Its theorem inventory, source discrepancy, explicit mathematical limitations, and independent-reproduction requirements are documented in the contribution record and [formal review boundary](external-contributions/lavictoire-gate0-v3.8/FORMAL_REVIEW.md).
+
+**Evidence status:** source-documented intake; clean build and independent reproduction **UNRESOLVED**. This contribution is linked for research navigation only and does not modify or supersede the frozen 102-equation Lean review target, nor establish physical interpretation or equivalence to EFMW equations.
